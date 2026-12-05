@@ -1,0 +1,47 @@
+DeanFlow mobile client against protected Lab 8 FastAPI
+Server AUTH_REQUIRED=true, seeded disposable SQLite database, loopback only.
+
+Flutter live test
+flutter test --no-pub --reporter expanded --dart-define=DEANFLOW_INTEGRATION_API_URL=http://127.0.0.1:8189 test/data/live_api_test.dart
+00:00 +0: loading mobile/test/data/live_api_test.dart
+00:00 +0: Lab 8 API authenticates, persists CRUD, enforces roles and revokes tokens
+00:02 +1: All tests passed!
+
+Server request statuses from this test
+GET /health HTTP/1.1 200 OK
+GET /health HTTP/1.1 200 OK
+POST /auth/register HTTP/1.1 201 Created
+GET / HTTP/1.1 200 OK
+POST /auth/login HTTP/1.1 200 OK
+GET /auth/me HTTP/1.1 200 OK
+GET / HTTP/1.1 200 OK
+POST /auth/login HTTP/1.1 200 OK
+GET /auth/me HTTP/1.1 200 OK
+GET /documents/lookups HTTP/1.1 200 OK
+POST /documents HTTP/1.1 201 Created
+GET /documents/5 HTTP/1.1 200 OK
+PATCH /documents/5 HTTP/1.1 200 OK
+GET / HTTP/1.1 200 OK
+POST /auth/login HTTP/1.1 200 OK
+GET /auth/me HTTP/1.1 200 OK
+GET /documents/lookups HTTP/1.1 200 OK
+GET /documents?limit=200 HTTP/1.1 200 OK
+DELETE /documents/5 HTTP/1.1 403 Forbidden
+DELETE /documents/5 HTTP/1.1 204 No Content
+GET /documents/5 HTTP/1.1 404 Not Found
+POST /auth/logout HTTP/1.1 204 No Content
+GET /auth/me HTTP/1.1 401 Unauthorized
+POST /auth/logout HTTP/1.1 204 No Content
+POST /auth/logout HTTP/1.1 204 No Content
+
+Independent Dart smoke assertions
+PASS executor register
+PASS administrator profile
+PASS executor profile
+PASS author comes from bearer session
+PASS lookup display label
+PASS single document read
+PASS persistent update and date-only field
+PASS executor is denied deletion
+PASS administrator can delete
+PASS logout clears the local session

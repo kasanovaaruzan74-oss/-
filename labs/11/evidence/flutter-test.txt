@@ -1,0 +1,26 @@
+$ flutter test --no-pub --reporter expanded --concurrency 1 test/deanflow_app_test.dart test/document_rules_test.dart test/data/api_repository_test.dart test/data/demo_repository_test.dart
+
+00:00 +0: loading /workspace/work/deanflow/mobile/test/deanflow_app_test.dart
+00:00 +0: /workspace/work/deanflow/mobile/test/deanflow_app_test.dart: login masks the password and reports invalid form input
+00:04 +1: /workspace/work/deanflow/mobile/test/deanflow_app_test.dart: executor can open a document and edit controls, but cannot delete
+00:06 +2: /workspace/work/deanflow/mobile/test/deanflow_app_test.dart: sign-out hides documents even if remote revocation fails
+00:07 +3: /workspace/work/deanflow/mobile/test/deanflow_app_test.dart: disconnected register shows an error and recovers on retry
+00:07 +4: /workspace/work/deanflow/mobile/test/deanflow_app_test.dart: the register can change the visual order from date to title
+00:08 +5: /workspace/work/deanflow/mobile/test/deanflow_app_test.dart: administrator can add, search, edit and confirm document removal
+00:14 +6: loading /workspace/work/deanflow/mobile/test/document_rules_test.dart
+00:16 +6: /workspace/work/deanflow/mobile/test/document_rules_test.dart: input validation requires a valid email and a password within the supported length
+00:16 +7: /workspace/work/deanflow/mobile/test/document_rules_test.dart: input validation rejects blank, short and long document titles after trimming
+00:16 +8: /workspace/work/deanflow/mobile/test/document_rules_test.dart: input validation allows an optional description and enforces its maximum
+00:16 +9: /workspace/work/deanflow/mobile/test/document_rules_test.dart: document register finds Kazakh titles and registration numbers without case sensitivity
+00:16 +10: /workspace/work/deanflow/mobile/test/document_rules_test.dart: document register combines query and direction filtering
+00:16 +11: /workspace/work/deanflow/mobile/test/document_rules_test.dart: document register sorts by date or title deterministically and preserves the input
+00:16 +12: loading /workspace/work/deanflow/mobile/test/data/api_repository_test.dart
+00:18 +12: /workspace/work/deanflow/mobile/test/data/api_repository_test.dart: uses the protected Lab 8 API for login, lookups and document CRUD
+00:18 +13: /workspace/work/deanflow/mobile/test/data/api_repository_test.dart: does not transmit a password to a Lab 8 server with protection disabled
+00:18 +14: /workspace/work/deanflow/mobile/test/data/api_repository_test.dart: normalizes invalid credentials, rejected deletion and lost network
+00:18 +15: /workspace/work/deanflow/mobile/test/data/api_repository_test.dart: clears an expired session and keeps server diagnostics private
+00:18 +16: loading /workspace/work/deanflow/mobile/test/data/demo_repository_test.dart
+00:21 +16: /workspace/work/deanflow/mobile/test/data/demo_repository_test.dart: keeps created, updated and removed data across demo repository instances
+00:22 +17: /workspace/work/deanflow/mobile/test/data/demo_repository_test.dart: requires credentials and keeps documents when an executor cannot delete
+00:22 +18: /workspace/work/deanflow/mobile/test/data/demo_repository_test.dart: retains both documents when separate demo instances write together
+00:22 +19: All tests passed!

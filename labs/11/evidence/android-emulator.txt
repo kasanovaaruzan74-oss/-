@@ -1,0 +1,16 @@
+DeanFlow Flutter Android emulator verification · 2026-12-01
+
+Build target: Android debug APK, x86_64
+Gradle assembleDebug: completed in 207.4s
+APK contents checked: classes.dex and lib/x86_64/libflutter.so
+APK SHA-256: 8be9120de5099573fc123ed77aba7a63146c353aed733891f24cff227427182c
+
+Emulator: Android API 28, boot completed
+PackageManager install: Success
+Activity: kz.deanflow.deanflow_mobile/.MainActivity
+Cold start: Android's initial wait expired while Flutter was initializing.
+First-frame retry: activity was focused and UIAutomator found «Жүйеге кіру».
+Emulator -> host FastAPI: GET /health returned HTTP 200 through 10.0.2.2.
+Authenticated Android flow: unverified. UIAutomator lost the root while entering credentials on the software-emulated device. Protected login and CRUD passed in Flutter Web and the live Dart/FastAPI test.
+Screen capture: 1080 × 1920 PNG from Android screencap.
+Screenshot: ../../10/screenshots/07-android-login.png

@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:networkSecurityConfig="@xml/deanflow_debug_network">
+        <meta-data
+            android:name="io.flutter.network-policy"
+            android:resource="@xml/deanflow_debug_network" />
+    </application>
+</manifest>

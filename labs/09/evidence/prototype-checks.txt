@@ -1,0 +1,5 @@
+№9 зертханалық жұмыс · Мобильді прототипті браузерде тексеру
+Іске қосылған нұсқа: labs/09/prototype/, жергілікті HTTP, сыртқы API жоқ.
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+PASS offline localhost launch; rejected login, five roles, calendar, filtering/empty, details/comment/history, form/date validation, reload persistence, workflow, notifications, theme, student restricted routes, task completion, approval, deadlines and admin; no overflow at 320/360/390/430/768/1280px.
